@@ -1,2 +1,5 @@
-# New_AI_Demo
-For practice
+# Project Title
+
+Git Practice session
+
+Just running commands
